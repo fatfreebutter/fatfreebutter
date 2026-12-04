@@ -1,4 +1,4 @@
-<img alt="A 32-second film: Anurag, AI systems that work in the real world. A phone call that switches to a backup model when a provider fails; a PIN check in code that the AI can't skip; matrices transforming in linmap3d; and past roles in security." src="film/film.gif" width="960">
+<img alt="A 69-second anime-style film. Anurag: AI systems that work in the real world. Episode 1, the voice agent: a phone call whose AI voice model fails and a backup takes over; a median wait of 0.5 seconds; a PIN check in code that talk can't get past; one real test call measured reply by reply. Episode 2, security: a keylogger, then machine learning that spots an anomaly. Episode 3: Baseline, the portfolio site and linmap3d. Episode 4: fixing a real bug with an AI coding agent, proven by tests. Open to HiWi and research roles." src="film/film.gif" width="960">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://profile-live.anuragftw1912.workers.dev/?theme=dark">

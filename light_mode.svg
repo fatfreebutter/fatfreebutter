@@ -26,7 +26,7 @@ text, tspan {white-space: pre;}
 <text fill="#24292f">
 <tspan x="395" y="30">anurag@freiburg <tspan class="dots">--------------------------------------------</tspan></tspan>
 <tspan x="395" y="50"><tspan class="key">OS</tspan>:<tspan class="dots"> ........................................... </tspan><tspan class="value">macOS, Linux</tspan></tspan>
-<tspan x="395" y="70"><tspan class="key">Uptime</tspan>:<tspan class="dots"> ....................... </tspan><tspan class="value">24 years, 11 months, 18 days</tspan></tspan>
+<tspan x="395" y="70"><tspan class="key">Uptime</tspan>:<tspan class="dots"> ....................... </tspan><tspan class="value">24 years, 11 months, 19 days</tspan></tspan>
 <tspan x="395" y="90"><tspan class="key">Host</tspan>:<tspan class="dots"> ...................... </tspan><tspan class="value">University of Freiburg, Germany</tspan></tspan>
 <tspan x="395" y="110"><tspan class="key">Kernel</tspan>:<tspan class="dots"> ................. </tspan><tspan class="value">MSc Computer Science, 3rd semester</tspan></tspan>
 <tspan x="395" y="130"><tspan class="key">Role</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">Research Assistant, Uniklinikum Freiburg</tspan></tspan>
@@ -51,6 +51,6 @@ text, tspan {white-space: pre;}
 <tspan x="395" y="510">- GitHub Stats <tspan class="dots">---------------------------------------------</tspan></tspan>
 <tspan x="395" y="530"><tspan class="key">Repos</tspan>:<tspan class="dots"> ............................. </tspan><tspan class="value">6</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="dots"> .......... </tspan><tspan class="value">2</tspan></tspan>
 <tspan x="395" y="550"><tspan class="key">Commits (1 year)</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">110</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">5</tspan></tspan>
-<tspan x="395" y="570"><tspan class="key">Commits (7 days)</tspan>:<tspan class="dots"> ................. </tspan><tspan class="value">33</tspan><tspan class="dots"> | </tspan><tspan class="key">Wave</tspan>:<tspan class="dots"> ........ </tspan><tspan class="value">loud</tspan></tspan>
+<tspan x="395" y="570"><tspan class="key">Commits (7 days)</tspan>:<tspan class="dots"> ................. </tspan><tspan class="value">28</tspan><tspan class="dots"> | </tspan><tspan class="key">Wave</tspan>:<tspan class="dots"> ........ </tspan><tspan class="value">loud</tspan></tspan>
 </text>
 </svg>
